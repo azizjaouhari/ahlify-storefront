@@ -36,7 +36,7 @@ Only what the product and the pilot plan commit to: Arabic and English answers f
 
 ## Going live on ahlify.com
 
-1. Repository Settings → Pages → Source: GitHub Actions (already set).
+1. Pages is on, with GitHub Actions as the source. The site is live at https://azizjaouhari.github.io/ahlify-storefront/.
 2. Add `ahlify.com` as the custom domain in Settings → Pages. GitHub then expects a `CNAME`; add `src/CNAME` and copy it in `build.py` if you prefer it in the build.
 3. At the domain registrar, point `ahlify.com` to GitHub Pages: A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and a `CNAME` for `www` to `azizjaouhari.github.io`.
 4. Turn on Enforce HTTPS once the certificate is issued.

@@ -15,7 +15,7 @@ It is a static site built by one Python script with no dependencies, and publish
 | `src/img/` | Product screenshots, taken from the Ahlify wireframes (sample school) |
 | `src/favicon.svg` | The icon |
 
-`site/` is build output and is not committed.
+`site/` is build output and is not committed. `raw-shots/` (ignored) holds the full-size captures the images were made from.
 
 ## Working on it
 
